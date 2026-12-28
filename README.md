@@ -155,7 +155,7 @@ The bench runs the mod's code against an image of the real executable, outside t
 
 **Can I use it with other mods?** The installer tells you when it finds one and asks if you want to continue. MKX TAG was not tested with other mods and does not work with MKXHook.
 
-**Windows or my antivirus warned me. What now?** The mod is not digitally signed and hooks into the memory of the game, so SmartScreen may warn you and Microsoft Defender may flag `MKXTag.asi`. All the code is here: it does not use the internet, change the registry or access other programs. Download only from this page, compare the SHA-256 in the Release and, if you prefer, [build it yourself](#building-from-source). If in doubt, do not install it.
+**Windows or my antivirus warned me. What now?** The mod is not digitally signed and hooks into the memory of the game, so SmartScreen may warn you and Microsoft Defender and other antivirus tools may flag the installer or `MKXTag.asi`. All the code is here: it does not use the internet, change the registry or access other programs. Download only from this page, compare the SHA-256 in the Release and, if you prefer, [build it yourself](#building-from-source). If in doubt, do not install it.
 
 ## Reporting bugs
 1. Close the game and copy `MKXTag.log` from the `MK10.exe` folder **before** starting it again. It is recreated every time.
