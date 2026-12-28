@@ -11,6 +11,7 @@ Bug reports with logs are the most useful contribution right now. Portuguese and
 ## Building
 1. Install Visual Studio 2022 Build Tools with the C++ x64 workload.
 2. Run `src/build.bat`. The plugin goes to `dist/MKXTag.asi`. Warnings are errors.
+3. Run `instalador/build.ps1` to pack it into `dist/MKX-TAG-Setup.exe`. It needs `dinput8.dll` (Ultimate ASI Loader x64 v10.1.4) and `MKXTag.ini` in `dist/`.
 
 If `vcvars64.bat` is somewhere else, set the `VCVARS` variable to its path.
 
@@ -25,7 +26,7 @@ If `vcvars64.bat` is somewhere else, set the `VCVARS` variable to its path.
 | `src/hud_native.cpp` | Second health bar and team texts |
 | `src/ui_view.cpp`, `ui_gfx.cpp` | Drawing of the team panel |
 | `src/selftest.cpp` | Bench tests, run against an image of your own executable |
-| `instalador/` | Installer, rollback and remover |
+| `instalador/` | Installer window, rollback and removal (C#, .NET Framework) |
 
 ## Conventions
 - Every hook checks the original bytes first and refuses to install if they differ.

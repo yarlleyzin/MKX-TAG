@@ -5,7 +5,7 @@ Tag **2 contra 2** no **Versus local** do Mortal Kombat XL (Steam), escolhido no
 - **Luta Única**: o jogo original, sem nada do mod.
 - **Luta em Duplas**: quatro lutadores, duas barras de vida por equipe, trocas, assistências e Tag Cancel.
 
-**É uma versão candidata, ainda sem validação final.** Já vistos em luta, em versões anteriores: trocas, 2 contra 2, algumas assistências, Tag Cancel, entrada do parceiro após o nocaute, Finish Him e revanche. Na 1.0.0 RC1, a Luta em Duplas já foi aberta pelo menu e jogada contra a CPU. **Falta confirmar em jogo:** o modo para dois jogadores, a Luta Única com o mod instalado e a maioria das assistências. O Microsoft Defender pode acusar o `MKXTag.asi`, que não tem assinatura digital; os resultados do VirusTotal estão na página do download.
+**É uma versão candidata, ainda sem validação final.** Já vistos em luta, em versões anteriores: trocas, 2 contra 2, algumas assistências, Tag Cancel, entrada do parceiro após o nocaute, Finish Him e revanche. Na 1.0.0 RC1, a Luta em Duplas já foi aberta pelo menu e jogada contra a CPU. **Falta confirmar em jogo:** o modo para dois jogadores, a Luta Única com o mod instalado e a maioria das assistências. O Microsoft Defender pode acusar o `MKXTag.asi`, que não tem assinatura digital; veja as perguntas frequentes na página do projeto.
 
 Mod de fã, gratuito e não oficial. Sem ligação com Warner Bros. Games, NetherRealm Studios ou Valve.
 
@@ -16,18 +16,19 @@ Mod de fã, gratuito e não oficial. Sem ligação com Warner Bros. Games, Nethe
 - O mod não libera personagens, trajes nem DLC, e não altera nenhum arquivo do jogo.
 
 ## Instalar ou atualizar
-1. Extraia o ZIP inteiro em uma pasta e feche o jogo.
-2. Dê dois cliques em **`instalar.cmd`**.
+1. Feche o jogo e abra o **`MKX-TAG-Setup.exe`**.
+2. Clique em **Instalar**.
 
 Ele acha o jogo em qualquer biblioteca da Steam, confere a versão, procura conflitos, copia os saves e a versão antiga do mod e só então instala. Se algo falhar no meio, desfaz. Ao atualizar, mantém o que você mudou no INI e a dupla salva.
 
-- Jogo não encontrado: `instalar.cmd -Pasta "D:\...\MK10\Binaries\Retail"`. Só conferir, sem copiar: `instalar.cmd -Simular`.
-- Sem permissão de escrita: rode como administrador.
+- Jogo não encontrado: clique em **Pasta do jogo** e escolha o `MK10.exe`.
+- Instalar à mão: copie os três arquivos da pasta `manual` para a pasta do `MK10.exe`.
+- Sem permissão de escrita: abra o instalador como administrador.
 - As cópias ficam em `Documentos\MKXTag` (`saves` e `versoes`). O mod nunca escreve nos saves; a cópia é só garantia.
 - O `dinput8.dll` é o **Ultimate ASI Loader x64 v10.1.4**, de ThirteenAG (licença MIT em `dinput8-LICENCA.txt`), sem alterações.
 - Os arquivos não têm assinatura digital, então o Windows ou o antivírus pode avisar. Confira os hashes em `SHA256SUMS.txt`.
 
-**Voltar à versão anterior:** `restaurar.cmd`. **Remover tudo:** `remover.cmd`. À mão: apague da pasta do `MK10.exe` os arquivos `MKXTag*` e o `dinput8.dll`. Não há arquivo do jogo para restaurar.
+**Voltar à versão anterior:** botão **Versão anterior**. **Remover tudo:** botão **Remover**. À mão: apague da pasta do `MK10.exe` os arquivos `MKXTag*` e o `dinput8.dll`. Não há arquivo do jogo para restaurar.
 
 ## Escolher o modo
 | Menu do jogo | Opção nova | Para |

@@ -39,4 +39,4 @@ Mandatory. Tick only what you saw in the game. If one fails, keep `MKXTag.log` b
 - [ ] Dez lutas seguidas, alternando os dois modos / Ten matches in a row, alternating modes
 - [ ] Perto de 60 quadros; anote os engasgos nas trocas / Close to 60 fps; note hitches around swaps
 - [ ] Story, Torres, Treino e Krypt abrem normalmente / Story, Towers, Training and the Krypt open normally
-- [ ] `remover.cmd` deixa o jogo como antes / `remover.cmd` leaves the game as it was
+- [ ] O botão Remover do instalador deixa o jogo como antes / The Remove button of the installer leaves the game as it was

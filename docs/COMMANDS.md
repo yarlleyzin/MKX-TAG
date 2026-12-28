@@ -9,12 +9,15 @@
 | Reabrir o painel de duplas / Reopen the team panel | F6 | F7 | R3 | `TeamSelect` |
 | No painel / In the panel | | | Direcional; A ou R3 confirma, B cancela / D-pad; A or R3 confirms, B cancels | |
 
-| Arquivo / File | Faz / Does |
+Instalador, por linha de comando / Installer, from the command line:
+
+| Opção / Option | Faz / Does |
 |---|---|
-| `instalar.cmd` | Instala ou atualiza / Installs or updates |
-| `instalar.cmd -Simular` | Só confere / Checks only |
-| `instalar.cmd -Pasta "..."` | Pasta do `MK10.exe` / `MK10.exe` folder |
-| `instalar.cmd -SemBackup` | Não copia os saves / Skips the save backup |
-| `instalar.cmd -PermitirOutrosMods` | Aceita outros mods, por sua conta / Allows other mods, at your own risk |
-| `restaurar.cmd` | Volta à versão anterior / Rolls back |
-| `remover.cmd` | Remove tudo / Removes everything |
+| `MKX-TAG-Setup.exe` | Abre a janela / Opens the window |
+| `/install` | Instala ou atualiza / Installs or updates |
+| `/check` | Só confere / Checks only |
+| `/restore` | Volta à versão anterior / Rolls back |
+| `/remove` | Remove tudo / Removes everything |
+| `/game="..."` | Pasta do `MK10.exe` / `MK10.exe` folder |
+| `/nosaves` | Não copia os saves / Skips the save backup |
+| `/allowmods` | Aceita outros mods, por sua conta / Allows other mods, at your own risk |

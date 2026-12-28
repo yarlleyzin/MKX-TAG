@@ -5,6 +5,7 @@
 - **Tag Team** in the game's own menu, below Single Fight, for one and two players.
 - The team panel opens by itself on the character screen.
 - `NativeMenu` option, to turn off only the menu integration.
+- `MKX-TAG-Setup.exe`: an installer with its own window, in English and Portuguese. It replaces the command scripts.
 - Bug report instructions in the manual.
 
 ### Known issues

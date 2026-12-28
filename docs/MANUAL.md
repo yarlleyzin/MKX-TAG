@@ -5,7 +5,7 @@
 - **Single Fight**: the original game, untouched by the mod.
 - **Tag Team**: four fighters, two health bars per team, swaps, assists and Tag Cancel.
 
-**This is a release candidate, not finally validated yet.** Seen in real matches with earlier versions: swaps, 2 vs 2, some assists, Tag Cancel, the partner entering after a knockout, Finish Him and rematch. In 1.0.0 RC1, Tag Team has been opened from the menu and played against the CPU. **Still to confirm in the game:** the two-player mode, Single Fight with the mod installed and most assists. Microsoft Defender may flag `MKXTag.asi`, which is not digitally signed; the VirusTotal results are on the download page.
+**This is a release candidate, not finally validated yet.** Seen in real matches with earlier versions: swaps, 2 vs 2, some assists, Tag Cancel, the partner entering after a knockout, Finish Him and rematch. In 1.0.0 RC1, Tag Team has been opened from the menu and played against the CPU. **Still to confirm in the game:** the two-player mode, Single Fight with the mod installed and most assists. Microsoft Defender may flag `MKXTag.asi`, which is not digitally signed; see the FAQ on the project page.
 
 Free, unofficial fan mod. Not affiliated with Warner Bros. Games, NetherRealm Studios or Valve.
 
@@ -16,18 +16,19 @@ Free, unofficial fan mod. Not affiliated with Warner Bros. Games, NetherRealm St
 - It does not unlock characters, skins or DLC, and it changes no game file.
 
 ## Install or update
-1. Extract the whole ZIP to a folder and close the game.
-2. Double-click **`instalar.cmd`** (install).
+1. Close the game and open **`MKX-TAG-Setup.exe`**.
+2. Click **Install**.
 
 It finds the game in any Steam library, checks the version, looks for conflicts, backs up your saves and the previous mod version, and only then installs. If something fails halfway, it undoes everything. Updates keep your INI changes and your saved team.
 
-- Game not found: `instalar.cmd -Pasta "D:\...\MK10\Binaries\Retail"`. Check only, copy nothing: `instalar.cmd -Simular`.
+- Game not found: click **Game folder** and choose `MK10.exe`.
+- Manual install: copy the three files in the `manual` folder to the `MK10.exe` folder.
 - No write permission: run it as administrator.
 - Backups go to `Documents\MKXTag` (`saves` and `versoes`). The mod never writes to your saves; the copy is just a safeguard.
 - `dinput8.dll` is the unmodified **Ultimate ASI Loader x64 v10.1.4** by ThirteenAG (MIT license in `dinput8-LICENCA.txt`).
 - The files are not digitally signed, so Windows or your antivirus may warn you. Check the hashes in `SHA256SUMS.txt`.
 
-**Roll back to the previous version:** `restaurar.cmd`. **Remove everything:** `remover.cmd`. By hand: delete `MKXTag*` and `dinput8.dll` from the `MK10.exe` folder. There is no game file to restore.
+**Roll back to the previous version:** the **Previous version** button. **Remove everything:** the **Remove** button. By hand: delete `MKXTag*` and `dinput8.dll` from the `MK10.exe` folder. There is no game file to restore.
 
 ## Choosing the mode
 | Game menu | New option | For |
