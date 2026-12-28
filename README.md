@@ -7,8 +7,8 @@
 
 <p align="center">
 <a href="../../releases"><img src="https://img.shields.io/badge/version-1.0.0_RC1-A92729?style=flat-square&labelColor=000000" alt="Version 1.0.0 RC1"></a>
-<a href="../../releases"><img src="https://img.shields.io/github/downloads/yarlleyzin/MKX-TAG/total?style=flat-square&labelColor=000000&color=555555&label=downloads" alt="Downloads"></a>
-<a href="https://github.com/yarlleyzin/MKX-TAG"><img src="https://img.shields.io/github/stars/yarlleyzin/MKX-TAG?style=flat-square&labelColor=000000&color=555555&label=stars" alt="Stars"></a>
+<a href="../../releases"><img src="https://img.shields.io/github/downloads/yarlleyzin/MKX-TAG/total?style=flat-square&labelColor=000000&color=555555&cacheSeconds=3600&label=downloads" alt="Downloads"></a>
+<a href="https://github.com/yarlleyzin/MKX-TAG"><img src="https://img.shields.io/github/stars/yarlleyzin/MKX-TAG?style=flat-square&labelColor=000000&color=555555&cacheSeconds=3600&label=stars" alt="Stars"></a>
 <a href="#requirements"><img src="https://img.shields.io/badge/platform-Windows_x64_%C2%B7_Steam-555555?style=flat-square&labelColor=000000" alt="Platform: Windows x64, Steam"></a>
 <a href="#requirements"><img src="https://img.shields.io/badge/mode-offline_only-555555?style=flat-square&labelColor=000000" alt="Offline only"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-555555?style=flat-square&labelColor=000000" alt="MIT license"></a>
