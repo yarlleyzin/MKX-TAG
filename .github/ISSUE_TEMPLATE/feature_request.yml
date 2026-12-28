@@ -1,0 +1,34 @@
+name: Suggestion / Sugestão
+description: An idea for Tag Team / Uma ideia para a Luta em Duplas
+title: "[Idea] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is missing or annoying today / O que falta ou incomoda hoje
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / Sua ideia
+    validations: { required: true }
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / Área
+      options:
+        - Menu and team selection / Menu e escolha das duplas
+        - HUD
+        - Swaps and Tag Cancel / Trocas e Tag Cancel
+        - Assists / Assistências
+        - CPU
+        - Installer and docs / Instalador e textos
+    validations: { required: true }
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope / Escopo
+      options:
+        - label: It does not involve online play, unlocks, DRM or game files. / Não envolve online, desbloqueios, DRM nem arquivos do jogo.
+          required: true

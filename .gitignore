@@ -1,0 +1,57 @@
+# Build
+/dist/
+/cache/
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.asi
+*.dll
+*.exe
+
+# Releases go to GitHub Releases, not to the repository
+*.zip
+*.sha256
+
+# Game files, dumps and debug symbols: never commit
+*.xxx
+*.upk
+*.gfx
+*.mko
+*.dds
+*.dmp
+*.bin
+*.raw
+*.sym
+*.tsv
+
+# Saves, logs and local settings
+*.sav
+*.log
+*_desempenho.csv
+MKXTag_duplas.ini
+/backup/
+/backup_saves/
+/logs/
+
+# Python, editors and system
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vs/
+.vscode/
+.idea/
+*.blend1
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Promo kit: contains third-party trademarks, keep private
+/PROMO/
+
+# Secrets
+.env
+*.pem
+*.key

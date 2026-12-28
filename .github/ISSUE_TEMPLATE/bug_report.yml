@@ -1,0 +1,63 @@
+name: Bug report / Relatar erro
+description: Something went wrong with the mod / Algo deu errado com o mod
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Copy `MKXTag.log` before starting the game again: it is recreated every time. Do not attach game files or saves.
+        Copie o `MKXTag.log` antes de abrir o jogo de novo: ele é recriado a cada abertura. Não anexe arquivos do jogo nem saves.
+  - type: input
+    id: version
+    attributes:
+      label: Mod version / Versão do mod
+      placeholder: 1.0.0 RC1
+    validations: { required: true }
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode / Modo
+      options:
+        - Tag Team vs CPU / Luta em Duplas contra a CPU
+        - Tag Team, two players / Luta em Duplas, dois jogadores
+        - Single Fight / Luta Única
+        - Menu or character screen / Menu ou tela de personagens
+        - Installer / Instalador
+        - Other / Outro
+    validations: { required: true }
+  - type: input
+    id: fighters
+    attributes:
+      label: Fighters, skins and variations / Lutadores, skins e variações
+      placeholder: "P1: ... + ...   P2: ... + ..."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected / O que aconteceu e o que você esperava
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to repeat it / Como repetir
+      placeholder: "1. ..."
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes:
+      label: MKXTag.log
+      description: Check it for folder names you would rather hide. / Veja se há nomes de pastas que prefira esconder.
+      render: text
+  - type: textarea
+    id: extra
+    attributes:
+      label: INI changes, other mods, screenshots / Mudanças no INI, outros mods, imagens
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before sending / Antes de enviar
+      options:
+        - label: I use the Steam version, build 5780873, in a local offline mode. / Uso a versão da Steam, build 5780873, em modo local e offline.
+          required: true
+        - label: I attached no game files or saves. / Não anexei arquivos do jogo nem saves.
+          required: true
