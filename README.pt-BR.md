@@ -54,8 +54,8 @@ Em qualquer outra versão do jogo o instalador recusa, e o mod se desliga sozinh
 ## Instalar
 <p align="center"><img src="docs/images/setup-pt.png" alt="Janela do instalador do MKX TAG" width="640"></p>
 
-1. Baixe o **`MKX-TAG-Setup.exe`** na página de [Releases](../../releases) e feche o jogo.
-2. Abra e clique em **Instalar**.
+1. Baixe o ZIP na página de [Releases](../../releases), extraia e feche o jogo.
+2. Abra o **`MKX-TAG-Setup.exe`** e clique em **Instalar**.
 3. Coloque a Steam em modo offline, abra o jogo e escolha **Luta em Duplas**.
 
 O instalador acha o jogo em qualquer biblioteca da Steam, confere a versão, procura conflitos e copia seus saves antes de mexer em algo. Se algo falhar no meio, ele desfaz tudo.
@@ -64,7 +64,7 @@ O instalador acha o jogo em qualquer biblioteca da Steam, confere a versão, pro
 
 <details><summary>Instalar à mão</summary>
 
-Baixe o ZIP e copie `MKXTag.asi`, `MKXTag.ini` e `dinput8.dll`, da pasta `manual`, para a pasta do `MK10.exe` (`steamapps/common/MK10/Binaries/Retail`). Para remover, apague `MKXTag*` e `dinput8.dll`.
+Copie `MKXTag.asi`, `MKXTag.ini` e `dinput8.dll`, da pasta `mod` do ZIP, para a pasta do `MK10.exe` (`steamapps/common/MK10/Binaries/Retail`). Para remover, apague `MKXTag*` e `dinput8.dll`.
 
 As opções de linha de comando do instalador estão em [COMMANDS](docs/COMMANDS.md).
 

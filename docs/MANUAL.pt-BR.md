@@ -16,13 +16,13 @@ Mod de fã, gratuito e não oficial. Sem ligação com Warner Bros. Games, Nethe
 - O mod não libera personagens, trajes nem DLC, e não altera nenhum arquivo do jogo.
 
 ## Instalar ou atualizar
-1. Feche o jogo e abra o **`MKX-TAG-Setup.exe`**.
+1. Extraia o ZIP inteiro, feche o jogo e abra o **`MKX-TAG-Setup.exe`**.
 2. Clique em **Instalar**.
 
 Ele acha o jogo em qualquer biblioteca da Steam, confere a versão, procura conflitos, copia os saves e a versão antiga do mod e só então instala. Se algo falhar no meio, desfaz. Ao atualizar, mantém o que você mudou no INI e a dupla salva.
 
 - Jogo não encontrado: clique em **Pasta do jogo** e escolha o `MK10.exe`.
-- Instalar à mão: copie os três arquivos da pasta `manual` para a pasta do `MK10.exe`.
+- Instalar à mão: copie os três arquivos da pasta `mod` para a pasta do `MK10.exe`.
 - Sem permissão de escrita: abra o instalador como administrador.
 - As cópias ficam em `Documentos\MKXTag` (`saves` e `versoes`). O mod nunca escreve nos saves; a cópia é só garantia.
 - O `dinput8.dll` é o **Ultimate ASI Loader x64 v10.1.4**, de ThirteenAG (licença MIT em `dinput8-LICENCA.txt`), sem alterações.

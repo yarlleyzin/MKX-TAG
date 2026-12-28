@@ -13,7 +13,7 @@
 
 **Problema conhecido:** quando o Ermac entra, um rastro verde pode cruzar a tela por cerca de meio segundo.
 
-**Instalar ou atualizar:** feche o jogo, abra o `MKX-TAG-Setup.exe` e clique em **Instalar**. **Desfazer:** no mesmo programa, **Versão anterior** ou **Remover**.
+**Instalar ou atualizar:** extraia o ZIP, feche o jogo, abra o `MKX-TAG-Setup.exe` e clique em **Instalar**. **Desfazer:** no mesmo programa, **Versão anterior** ou **Remover**.
 
 ---
 
@@ -30,6 +30,6 @@
 
 **Known issue:** when Ermac enters, a green trail can cross the screen for about half a second.
 
-**Install or update:** close the game, open `MKX-TAG-Setup.exe` and click **Install**. **Undo:** in the same program, **Previous version** or **Remove**.
+**Install or update:** extract the ZIP, close the game, open `MKX-TAG-Setup.exe` and click **Install**. **Undo:** in the same program, **Previous version** or **Remove**.
 
 Mod de fã não oficial. / Unofficial fan mod.

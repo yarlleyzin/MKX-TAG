@@ -54,8 +54,8 @@ On any other game version the installer refuses to continue and the mod turns it
 ## Install
 <p align="center"><img src="docs/images/setup.png" alt="MKX TAG installer window" width="640"></p>
 
-1. Download **`MKX-TAG-Setup.exe`** from the [Releases](../../releases) page and close the game.
-2. Open it and click **Install**.
+1. Download the ZIP from the [Releases](../../releases) page, extract it and close the game.
+2. Open **`MKX-TAG-Setup.exe`** and click **Install**.
 3. Set Steam to offline mode, start the game and pick **Tag Team**.
 
 The installer finds the game in any Steam library, checks the version, looks for conflicts and backs up your saves before it touches anything. If something fails halfway, it undoes everything.
@@ -64,7 +64,7 @@ The installer finds the game in any Steam library, checks the version, looks for
 
 <details><summary>Manual install</summary>
 
-Download the ZIP and copy `MKXTag.asi`, `MKXTag.ini` and `dinput8.dll` from the `manual` folder to the `MK10.exe` folder (`steamapps/common/MK10/Binaries/Retail`). To remove, delete `MKXTag*` and `dinput8.dll`.
+Copy `MKXTag.asi`, `MKXTag.ini` and `dinput8.dll` from the `mod` folder of the ZIP to the `MK10.exe` folder (`steamapps/common/MK10/Binaries/Retail`). To remove, delete `MKXTag*` and `dinput8.dll`.
 
 The command line options of the installer are in [COMMANDS](docs/COMMANDS.md).
 

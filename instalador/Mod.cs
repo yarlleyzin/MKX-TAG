@@ -5,7 +5,6 @@ using System.Diagnostics;
 using System.Globalization;
 using System.IO;
 using System.Linq;
-using System.Reflection;
 using System.Security.Cryptography;
 using System.Text;
 using System.Text.RegularExpressions;
@@ -97,14 +96,17 @@ partial class Mod
             try { File.Open(P(n), FileMode.Open, FileAccess.ReadWrite, FileShare.None).Close(); }
             catch (Exception) { throw new Aviso(n + T(" está em uso ou protegido contra gravação. Nada foi alterado.", " is in use or write-protected. Nothing was changed.")); }
     }
+    // Os arquivos do mod ficam na pasta mod, ao lado do instalador. So entram se forem exatamente os desta versao
     void AbrePacote()
     {
+        var pasta = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "mod");
+        if (!Directory.Exists(pasta)) throw new Aviso(T("A pasta mod não está ao lado do instalador. Extraia o ZIP inteiro e abra de novo.", "The mod folder is not next to the installer. Extract the whole ZIP and open it again."));
         foreach (var n in Pacote)
-            using (var r = Assembly.GetExecutingAssembly().GetManifestResourceStream(n)) using (var m = new MemoryStream())
-            {
-                r.CopyTo(m); itens[n] = m.ToArray();
-                if (Sha(itens[n]) != Hashes[n]) throw new Aviso(n + T(" do instalador está diferente do original. Baixe de novo.", " in the installer differs from the original. Download it again."));
-            }
+        {
+            var f = Path.Combine(pasta, n); if (!File.Exists(f)) throw new Aviso(T("Falta ", "Missing file: ") + n + T(" na pasta mod. O antivírus pode ter removido.", " in the mod folder. Your antivirus may have removed it."));
+            itens[n] = File.ReadAllBytes(f);
+            if (Sha(itens[n]) != Hashes[n]) throw new Aviso(n + T(" está diferente do original. Baixe de novo.", " differs from the original. Download it again."));
+        }
     }
     enum Carregador { Nenhum, Nosso, Outro }
     Carregador QualCarregador() { var d = P("dinput8.dll"); return !File.Exists(d) ? Carregador.Nenhum : Sha(d) == DllHash ? Carregador.Nosso : Carregador.Outro; }

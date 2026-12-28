@@ -16,13 +16,13 @@ Free, unofficial fan mod. Not affiliated with Warner Bros. Games, NetherRealm St
 - It does not unlock characters, skins or DLC, and it changes no game file.
 
 ## Install or update
-1. Close the game and open **`MKX-TAG-Setup.exe`**.
+1. Extract the whole ZIP, close the game and open **`MKX-TAG-Setup.exe`**.
 2. Click **Install**.
 
 It finds the game in any Steam library, checks the version, looks for conflicts, backs up your saves and the previous mod version, and only then installs. If something fails halfway, it undoes everything. Updates keep your INI changes and your saved team.
 
 - Game not found: click **Game folder** and choose `MK10.exe`.
-- Manual install: copy the three files in the `manual` folder to the `MK10.exe` folder.
+- Manual install: copy the three files in the `mod` folder to the `MK10.exe` folder.
 - No write permission: run it as administrator.
 - Backups go to `Documents\MKXTag` (`saves` and `versoes`). The mod never writes to your saves; the copy is just a safeguard.
 - `dinput8.dll` is the unmodified **Ultimate ASI Loader x64 v10.1.4** by ThirteenAG (MIT license in `dinput8-LICENCA.txt`).
