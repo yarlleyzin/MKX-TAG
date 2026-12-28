@@ -60,6 +60,9 @@ Em qualquer outra versão do jogo o instalador recusa, e o mod se desliga sozinh
 2. Abra o **`MKX-TAG-Setup.exe`** e clique em **Instalar**.
 3. Coloque a Steam em modo offline, abra o jogo e escolha **Luta em Duplas**.
 
+> [!IMPORTANT]
+> **Aviso de antivírus: provável falso positivo.** O Microsoft Defender e alguns outros antivírus podem acusar o instalador ou o `MKXTag.asi`. Os arquivos não têm assinatura digital e o mod se encaixa na memória do jogo, o que costuma disparar a detecção automática. Os fabricantes ainda não confirmaram o falso positivo. O código está todo aqui para conferir. Baixe só desta página, compare o SHA-256 da Release e, na dúvida, não instale.
+
 O instalador acha o jogo em qualquer biblioteca da Steam, confere a versão, procura conflitos e copia seus saves antes de mexer em algo. Se algo falhar no meio, ele desfaz tudo.
 
 **Desinstalar:** abra o mesmo programa e clique em **Remover**. Para voltar a uma versão anterior do mod, use **Versão anterior**.
@@ -157,7 +160,7 @@ A bancada roda o código do mod sobre uma imagem do executável real, fora do jo
 
 **Posso usar com outros mods?** O instalador avisa quando acha um e pergunta se você quer continuar. O MKX TAG não foi testado com outros mods e não funciona com o MKXHook.
 
-**O Windows ou o antivírus avisou. E agora?** O mod não tem assinatura digital e se encaixa na memória do jogo, então o SmartScreen pode avisar e o Microsoft Defender e outros antivírus podem acusar o instalador ou o `MKXTag.asi`. O código está todo aqui: não usa internet, não mexe no registro e não acessa outros programas. Baixe só desta página, compare o SHA-256 da Release e, se preferir, [compile você mesmo](#compilar). Na dúvida, não instale.
+**O Windows ou o antivírus avisou. E agora?** Veja o [aviso de antivírus](#instalar). O SmartScreen também pode dizer que o aplicativo não é reconhecido, porque falta a assinatura digital. O mod não usa internet, não mexe no registro e não acessa outros programas. Se preferir, [compile você mesmo](#compilar).
 
 ## Gostou do mod?
 Deixe uma estrela: clique no botão e depois em **Star**, no alto da página. Isso ajuda outros jogadores a achar o projeto.

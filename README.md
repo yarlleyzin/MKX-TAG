@@ -60,6 +60,9 @@ On any other game version the installer refuses to continue and the mod turns it
 2. Open **`MKX-TAG-Setup.exe`** and click **Install**.
 3. Set Steam to offline mode, start the game and pick **Tag Team**.
 
+> [!IMPORTANT]
+> **Antivirus notice: likely false positive.** Microsoft Defender and a few other antivirus tools may flag the installer or `MKXTag.asi`. The files are not digitally signed and the mod hooks into the memory of the game, which tends to trigger automatic detection. The vendors have not confirmed the false positive yet. All the code is here for you to check. Download only from this page, compare the SHA-256 in the Release and, if in doubt, do not install it.
+
 The installer finds the game in any Steam library, checks the version, looks for conflicts and backs up your saves before it touches anything. If something fails halfway, it undoes everything.
 
 **Uninstall:** open the same program and click **Remove**. To go back to an earlier version of the mod, use **Previous version**.
@@ -157,7 +160,7 @@ The bench runs the mod's code against an image of the real executable, outside t
 
 **Can I use it with other mods?** The installer tells you when it finds one and asks if you want to continue. MKX TAG was not tested with other mods and does not work with MKXHook.
 
-**Windows or my antivirus warned me. What now?** The mod is not digitally signed and hooks into the memory of the game, so SmartScreen may warn you and Microsoft Defender and other antivirus tools may flag the installer or `MKXTag.asi`. All the code is here: it does not use the internet, change the registry or access other programs. Download only from this page, compare the SHA-256 in the Release and, if you prefer, [build it yourself](#building-from-source). If in doubt, do not install it.
+**Windows or my antivirus warned me. What now?** See the [antivirus notice](#install). SmartScreen may also say the app is not recognized, because it has no digital signature. The mod does not use the internet, change the registry or access other programs. If you prefer, [build it yourself](#building-from-source).
 
 ## Enjoying the mod?
 Leave a star: click the button and then **Star**, at the top of the page. It helps other players find the project.
