@@ -3,10 +3,12 @@
 <h1 align="center">MKX TAG</h1>
 <p align="center"><b>Four fighters. Two teams. One fight.</b><br>Local tag team fights for Mortal Kombat XL on PC, picked from the game's own menu.</p>
 
-<p align="center"><a href="../../releases"><img src="https://img.shields.io/badge/DOWNLOAD-INSTALLER-A92729?style=for-the-badge&labelColor=000000" alt="Download the installer" height="42"></a></p>
+<p align="center"><a href="../../releases"><img src="https://img.shields.io/badge/DOWNLOAD-INSTALLER-A92729?style=for-the-badge&labelColor=000000" alt="Download the installer" height="42"></a> <a href="../../stargazers"><img src="https://img.shields.io/badge/LEAVE_A-STAR-555555?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="Leave a star on GitHub" height="42"></a></p>
 
 <p align="center">
 <a href="../../releases"><img src="https://img.shields.io/badge/version-1.0.0_RC1-A92729?style=flat-square&labelColor=000000" alt="Version 1.0.0 RC1"></a>
+<a href="../../releases"><img src="https://img.shields.io/github/downloads/yarlleyzin/MKX-TAG/total?style=flat-square&labelColor=000000&color=555555&label=downloads" alt="Downloads"></a>
+<a href="../../stargazers"><img src="https://img.shields.io/github/stars/yarlleyzin/MKX-TAG?style=flat-square&labelColor=000000&color=555555&label=stars" alt="Stars"></a>
 <a href="#requirements"><img src="https://img.shields.io/badge/platform-Windows_x64_%C2%B7_Steam-555555?style=flat-square&labelColor=000000" alt="Platform: Windows x64, Steam"></a>
 <a href="#requirements"><img src="https://img.shields.io/badge/mode-offline_only-555555?style=flat-square&labelColor=000000" alt="Offline only"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-555555?style=flat-square&labelColor=000000" alt="MIT license"></a>
@@ -156,6 +158,11 @@ The bench runs the mod's code against an image of the real executable, outside t
 **Can I use it with other mods?** The installer tells you when it finds one and asks if you want to continue. MKX TAG was not tested with other mods and does not work with MKXHook.
 
 **Windows or my antivirus warned me. What now?** The mod is not digitally signed and hooks into the memory of the game, so SmartScreen may warn you and Microsoft Defender and other antivirus tools may flag the installer or `MKXTag.asi`. All the code is here: it does not use the internet, change the registry or access other programs. Download only from this page, compare the SHA-256 in the Release and, if you prefer, [build it yourself](#building-from-source). If in doubt, do not install it.
+
+## Enjoying the mod?
+Leave a star: click the button and then **Star**, at the top of the page. It helps other players find the project.
+
+<p align="center"><a href="../../stargazers"><img src="https://img.shields.io/badge/LEAVE_A-STAR-555555?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="Leave a star on GitHub" height="42"></a></p>
 
 ## Reporting bugs
 1. Close the game and copy `MKXTag.log` from the `MK10.exe` folder **before** starting it again. It is recreated every time.
