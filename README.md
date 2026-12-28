@@ -13,7 +13,7 @@
 
 <p align="center">English | <a href="README.pt-BR.md">Português</a></p>
 
-<p align="center"><a href="docs/media/trailer.mp4"><img src="docs/images/trailer.png" alt="Watch the trailer" width="720"></a><br><sub>Click to watch the trailer (54 s, real gameplay).</sub></p>
+<p align="center"><a href="https://github.com/user-attachments/assets/87bac18b-e665-4762-abc5-6b6560991b4e"><img src="docs/images/trailer.png" alt="Watch the trailer" width="720"></a><br><sub>Click to watch the trailer (54 s, real gameplay).</sub></p>
 
 > **Release candidate.** Tag Team was played in full matches against the CPU. The two-player mode and Single Fight with the mod installed still need testing in 1.0.0 RC1. See [what has been tested](#what-has-been-tested).
 

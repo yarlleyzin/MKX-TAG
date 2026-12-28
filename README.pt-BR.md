@@ -13,7 +13,7 @@
 
 <p align="center"><a href="README.md">English</a> | Português</p>
 
-<p align="center"><a href="docs/media/trailer.mp4"><img src="docs/images/trailer.png" alt="Assistir ao trailer" width="720"></a><br><sub>Clique para assistir ao trailer (54 s, gameplay real).</sub></p>
+<p align="center"><a href="https://github.com/user-attachments/assets/87bac18b-e665-4762-abc5-6b6560991b4e"><img src="docs/images/trailer.png" alt="Assistir ao trailer" width="720"></a><br><sub>Clique para assistir ao trailer (54 s, gameplay real).</sub></p>
 
 > **Versão candidata.** A Luta em Duplas foi jogada em partidas completas contra a CPU. O modo para dois jogadores e a Luta Única com o mod instalado ainda precisam ser testados na 1.0.0 RC1. Veja [o que já foi testado](#o-que-já-foi-testado).
 
